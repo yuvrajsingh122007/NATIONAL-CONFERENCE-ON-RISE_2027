@@ -11,3 +11,9 @@
  .track figure{flex-basis:100%}
  .brand small{max-width:14rem;line-height:1.3}
 }
+/* MOBILE HEADER: logo and Menu button on one row */
+@media (max-width:900px){
+ .brand{flex:1 1 0;min-width:0}
+ .brand img{flex:none}
+ .menu-btn{flex:none}
+}
