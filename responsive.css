@@ -1,0 +1,13 @@
+@media (max-width:900px){
+ .js .menu-btn{display:block;background:none;border:1px solid var(--navy);border-radius:6px;padding:.5rem .9rem;color:var(--navy);font:600 .95rem var(--body)}
+ .js nav{display:none;width:100%}.js nav.open{display:block}.js nav ul{flex-direction:column;gap:.25rem}
+ .hero-grid,.cols{grid-template-columns:1fr}
+ .highlights,.grid{grid-template-columns:repeat(2,1fr)}
+ .track figure{flex-basis:calc((100% - 1rem)/2)}
+}
+@media (max-width:600px){
+ section{padding:2.5rem 0}
+ .dates,.tracks,.grid{grid-template-columns:1fr}
+ .track figure{flex-basis:100%}
+ .brand small{max-width:14rem;line-height:1.3}
+}
