@@ -5,5 +5,6 @@ document.querySelectorAll('a[data-pending]').forEach(a => {
   a.removeAttribute('href');
   a.setAttribute('aria-disabled', 'true');
   a.classList.add('disabled');
-  a.textContent += ' (link not yet added)';
+  if (a.hasAttribute('data-quiet')) { a.title = 'Link not yet added'; return; }
+  (a.querySelector('span') || a).append(' (link not yet added)');
 });

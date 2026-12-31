@@ -43,3 +43,20 @@ footer{background:var(--navy);color:#fff;padding:2.5rem 0 1rem}
 .cols{display:grid;grid-template-columns:2fr 1fr 1fr;gap:2rem}.cols ul{list-style:none;margin:0;padding:0}
 address{font-style:normal}.copy{font-size:.85rem}
 @media (prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
+/* CONTACT LINKS WITH ICONS */
+.contact a,.social{display:flex;flex-wrap:wrap;align-items:center;gap:.6rem}
+.contact a span{flex:1;min-width:0}
+.contact a{display:inline-flex;flex-wrap:nowrap;text-decoration:none;padding:.3rem 0}
+.contact a:hover span{text-decoration:underline}
+.contact svg{width:36px;height:36px;padding:8px;flex:none;border-radius:8px;background:var(--navy);fill:none;stroke:var(--gold);stroke-width:1.6}
+.social a{background:var(--white);border:1px solid #dde3ec;border-radius:8px;padding:.4rem .8rem}
+.contact a.disabled{color:#4a5568;cursor:default}
+.contact a.disabled:hover span{text-decoration:none}
+/* FOOTER: logo and social icons */
+.cols{grid-template-columns:1fr auto;align-items:center}
+.foot-brand{display:flex;align-items:flex-start;gap:1rem}.foot-brand img{flex:none;border-radius:8px;background:var(--white)}
+.foot-brand p{margin:.25rem 0 0}
+.foot-social{display:flex;flex-wrap:wrap;gap:.75rem}
+.foot-social a{display:grid;place-items:center;width:44px;height:44px;background:var(--white);border-radius:8px}
+.copy a{color:var(--gold)}
+footer .copy{max-width:min(1100px,100% - 2.5rem);margin-top:1.5rem}
