@@ -35,7 +35,7 @@ dd{margin:0}.dates dd{font:600 1.35rem var(--head)}
 .highlights svg{display:block;width:32px;height:32px;fill:none;stroke:var(--navy);stroke-width:1.5}
 .people{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:1.25rem;margin-bottom:1rem}
 .profile{background:#fff;border:1px solid #dde3ec;border-radius:8px;padding:1.25rem}
-.profile img{border-radius:50%;object-fit:cover;width:96px;height:96px}
+.profile img{border-radius:50%;object-fit:cover;width:75px;height:100px}
 .role{font-weight:600}
 .quote{border-left:4px solid var(--gold);padding-left:1rem;font-size:1.2rem}
 .contact dt{font-weight:600;margin-top:.75rem}
@@ -60,3 +60,4 @@ address{font-style:normal}.copy{font-size:.85rem}
 .foot-social a{display:grid;place-items:center;width:44px;height:44px;background:var(--white);border-radius:8px}
 .copy a{color:var(--gold)}
 footer .copy{max-width:min(1100px,100% - 2.5rem);margin-top:1.5rem}
+#countdown{font-variant-numeric:tabular-nums}
