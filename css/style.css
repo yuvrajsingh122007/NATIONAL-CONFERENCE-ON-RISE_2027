@@ -117,3 +117,24 @@ footer .foot-social a:hover img{transform:scale(1.15)}   /* icon grows slightly 
 .dev-notice span{animation:blink 1.5s ease-in-out infinite}
 @keyframes blink{50%{opacity:.15}}
 @media (prefers-reduced-motion:reduce){.dev-notice span{animation:none}}
+
+/* BACKGROUND PHOTO: About the conference */
+.overview-bg{
+  color:#fff;
+  background:
+    linear-gradient(rgba(20,43,74,.82),rgba(20,43,74,.82)),   /* navy layer keeps text readable */
+    url("../assets/images/poster/Gec\ Siwan.jpg") center / cover no-repeat;
+}
+.overview-bg .highlights svg{stroke:var(--gold)}
+.overview-bg .btn.line{color:#fff;border-color:#fff}
+.overview-bg .btn.line:hover{background:#fff;color:var(--navy)}
+
+/* HOVER EFFECT: developer name in footer */
+footer .copy a{display:inline-block;color:var(--gold);text-decoration:underline;transition:transform .25s,color .25s}
+footer .copy a:hover,
+footer .copy a:focus-visible{color:var(--cyan);transform:translateY(-3px);text-shadow:0 0 8px rgba(57,175,197,.6);cursor:pointer}
+@media (prefers-reduced-motion:reduce){
+  footer .copy a{transition:none}
+  footer .copy a:hover{transform:none}
+}
+
