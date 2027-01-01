@@ -6,3 +6,6 @@ figure{margin:0}.shot{display:block;width:100%;border:0;padding:0;background:non
 dialog{border:0;border-radius:8px;padding:1rem;width:min(900px,94vw);color:var(--navy)}
 dialog::backdrop{background:rgba(10,22,40,.88)}
 dialog img{display:block;width:100%;max-height:70vh;object-fit:contain}
+/* CAROUSEL: one full-width photo at a time */
+.carousel .track figure{flex:0 0 100%;scroll-snap-align:start;scroll-snap-stop:always}
+.carousel .shot img{width:100%;height:auto;aspect-ratio:16/9;max-height:520px;object-fit:cover}

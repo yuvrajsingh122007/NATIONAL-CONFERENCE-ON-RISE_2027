@@ -64,3 +64,56 @@ footer .copy{max-width:min(1100px,100% - 2.5rem);margin-top:1.5rem}
 /* FOOTER ICON SIZE: keeps every social icon small */
 footer .foot-social a{display:flex;align-items:center;justify-content:center;flex:none;width:44px;height:44px;padding:0;overflow:hidden}
 footer .foot-social a img{width:24px !important;height:24px !important;max-width:24px;object-fit:contain}
+/* STICKY HEADER: stays at the top while scrolling */
+.site-header{position:sticky;top:0;z-index:20}
+html{scroll-padding-top:90px}          /* stops the header covering linked sections */
+
+@media (max-width:900px){
+ .js nav.open{max-height:calc(100vh - 100px);overflow-y:auto}   /* long menu can scroll */
+}
+.profile img{width:110px;height:110px;object-fit:cover;object-position:top}
+/* PROFILE CARDS: design A */
+.profile{display:flex;flex-direction:column;align-items:center;text-align:center;padding:1.5rem 1rem;border-top:4px solid var(--gold);border-radius:10px;transition:transform .25s,box-shadow .25s,border-color .25s}
+.profile img{border:3px solid var(--gold);margin-bottom:.75rem;transition:border-color .25s}
+.profile p{margin:.15rem 0}
+.profile .badge{background:#F5EDDA;color:#5C4718;border-radius:4px;padding:0 .6rem;font-size:.8rem;font-weight:600;margin-bottom:.5rem}
+.profile h3{color:#142B4A;margin:0 0 .25rem}                 /* name: navy */
+.profile .designation{color:#1B6E7E;font-weight:600}         /* designation: teal */
+.profile .institution{color:#7A5C1E}                         /* institution: dark gold */
+.profile .expertise{color:#6B3A6E;border-top:1px solid #dde3ec;padding-top:.75rem;margin-top:.75rem;align-self:stretch}  /* expertise: plum */
+.profile:hover{transform:translateY(-6px);box-shadow:0 10px 24px rgba(20,43,74,.16);border-color:var(--cyan)}
+.profile:hover img{border-color:var(--cyan)}
+@media (prefers-reduced-motion:reduce){.profile{transition:none}.profile:hover{transform:none}}
+
+/* FOOTER ICONS: hover effect */
+footer .foot-social a{transition:transform .25s,background-color .25s,box-shadow .25s}
+footer .foot-social a img{transition:transform .25s}
+
+footer .foot-social a:hover,
+footer .foot-social a:focus-visible{
+  transform:translateY(-5px);                  /* lifts the box */
+  background:var(--gold);                      /* gold background */
+  box-shadow:0 6px 14px rgba(0,0,0,.35);
+  cursor:pointer;
+}
+footer .foot-social a:hover img{transform:scale(1.15)}   /* icon grows slightly */
+
+@media (prefers-reduced-motion:reduce){
+  footer .foot-social a,footer .foot-social a img{transition:none}
+  footer .foot-social a:hover,footer .foot-social a:hover img{transform:none}
+}
+
+/* BUTTON HOVER EFFECT */
+.btn{transition:transform .2s,box-shadow .2s,background-color .2s,color .2s}
+.btn:not(.disabled):hover,
+.btn:not(.disabled):focus-visible{transform:translateY(-3px);box-shadow:0 6px 14px rgba(0,0,0,.25)}
+.btn:not(.ghost):not(.line):not(.disabled):hover{background:var(--navy);color:#fff;border-color:var(--gold)}
+.btn.ghost:hover{background:#fff;color:var(--navy)}
+.btn.line:not(.disabled):hover{background:var(--navy);color:#fff}
+@media (prefers-reduced-motion:reduce){.btn{transition:none}.btn:not(.disabled):hover{transform:none}}
+
+/* BLINKING DEVELOPMENT NOTICE */
+.dev-notice{max-width:none;margin:0;padding:.35rem 1rem;text-align:center;background:#FDECEC;color:#C00000;font-weight:600}
+.dev-notice span{animation:blink 1.5s ease-in-out infinite}
+@keyframes blink{50%{opacity:.15}}
+@media (prefers-reduced-motion:reduce){.dev-notice span{animation:none}}
