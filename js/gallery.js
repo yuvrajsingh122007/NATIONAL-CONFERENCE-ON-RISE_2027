@@ -1,16 +1,17 @@
 // Carousel (auto-advance, buttons, native swipe) and lightbox
 (() => {
   const box = document.createElement('dialog');
-  box.setAttribute('aria-label', 'Enlarged photograph');
-  box.innerHTML = '<button type="button" class="btn line" autofocus>Close</button><img alt=""><p></p>';
+  box.className = 'lightbox';
+  box.setAttribute('aria-label', 'Full screen photograph');
+  box.innerHTML = '<button type="button" autofocus>&times; Close</button><img alt="">';
   document.body.append(box);
-  box.querySelector('button').onclick = () => box.close();
-  box.onclick = e => { if (e.target === box) box.close(); };
+  const big = box.querySelector('img');
+  box.onclick = () => box.close();      // click anywhere (or press Escape) to close
+
   document.querySelectorAll('.shot').forEach(shot => shot.onclick = () => {
-    const img = shot.querySelector('img'), big = box.querySelector('img');
+    const img = shot.querySelector('img');
     big.src = img.src; big.alt = img.alt;
-    box.querySelector('p').textContent = shot.parentElement.querySelector('figcaption').textContent;
-    box.showModal();                  // Escape closes it
+    box.showModal();
   });
 
   const car = document.querySelector('.carousel');
